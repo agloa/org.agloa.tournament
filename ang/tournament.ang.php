@@ -17,6 +17,4 @@ return array(
   array(
     0 => 'ang/tournament',
   ),
-  'settings' =>
-  array(),
 );
